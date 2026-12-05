@@ -30,3 +30,12 @@ let nameIdObject2 = { name: 'juan', id: 1, print() {}, select() {} }
 // de nameIdObject2    
 nameIdObject = nameIdObject2
 
+
+const numero = 0
+
+if (numero == 0) {
+    let numero = 2
+    console.log(numero)
+}
+
+console.log(numero)
