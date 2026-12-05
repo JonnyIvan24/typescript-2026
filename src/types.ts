@@ -1,3 +1,5 @@
+type StringOrNumber = number | string
+
 function printObject(obj:string | number) {
     console.log(obj)
 }
@@ -5,7 +7,7 @@ function printObject(obj:string | number) {
 printObject('hola')
 printObject(1)
 
-function suma(a: number | string, b: number | string) {
+function suma(a: StringOrNumber, b: StringOrNumber) {
     if (typeof a === 'string') {
         console.log(a + b)
     }
